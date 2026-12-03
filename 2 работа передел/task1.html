@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работа 2 — Задание 1</title>
+    <style>
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+
+.task1 {
+    /* margin запрещён, поэтому стандартный отступ body (8px сверху и снизу)
+       вычитаем из высоты экрана — цифры ровно по центру */
+    min-height: calc(100vh - 16px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.numbers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.digit { display: flex; flex-direction: column; }
+.digit-row { display: flex; }
+.digit-row > div { width: 35px; height: 35px; }
+.digit-row .b { background: #000; }
+
+@media (max-width: 767px) {
+    .numbers { gap: 15px; }
+    .digit-row > div { width: 20px; height: 20px; }
+}
+    </style>
+</head>
+<body>
+  <div class="task1">
+    <div class="numbers">
+      <div class="digit">
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+      </div>
+      <div class="digit">
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+        <div class="digit-row"><div></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+        <div class="digit-row"><div></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div></div><div></div><div></div><div></div><div class="b"></div></div>
+        <div class="digit-row"><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div><div class="b"></div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
